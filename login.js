@@ -9,7 +9,7 @@ document.getElementById("form-container").addEventListener("submit",function dat
     
     if(storeData.email===email && storeData.password===password){
       alert("login successfully !!!!!!!")
-      window.location.href="../ECOMMERECE2/home.html"
+      window.location.href="../ECOMMERECE SHOPPING WEBPAGE/home.html"
     }else{
         alert("Enter a valid credential!!!!")
     }
